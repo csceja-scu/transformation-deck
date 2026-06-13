@@ -1,0 +1,34 @@
+# QA and verification artifacts
+qa_*/
+qa_full/
+qa_manual/
+
+# PDF exports
+pdf_export_*/
+hq_pdf_*/
+retina_pdf_*/
+edge_to_edge_*/
+fine_tuned_*/
+image_narrative_*/
+slide-exports/
+*.pdf
+
+# Earlier versions and working drafts
+individual-transformation.html
+individual-transformation.v1.html
+individual-transformation.v2-before-iteration2.html
+narrative-reflection-working-draft.md
+critique-individual-transformation.md
+ollama_iter1_critique.txt
+latest_qa_dir.txt
+
+# Unused generated assets
+generated-assets/autopilot-choice.png
+generated-assets/body-assessment-evidence.png
+generated-assets/body-surfacing.png
+generated-assets/cover-threshold.png
+generated-assets/generated-contact-sheet.jpg
+generated-assets/iteration-contact-sheet.jpg
+
+# OS
+.DS_Store
